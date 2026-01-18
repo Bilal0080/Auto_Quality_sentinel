@@ -1,0 +1,7 @@
+{
+  "name": "AutoQuality Sentinel",
+  "description": "A high-performance automotive defect tracking and analysis system for dressup and body alignment, featuring real-time AI-driven insights for Corolla, Yaris, Fortuner, and IMV series vehicles.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
